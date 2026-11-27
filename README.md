@@ -74,7 +74,7 @@ this is done in json file of preferences with code runner code
 
 //chapter2
 
-learn the types of instructions
+<!-- learn the types of instructions -->
 
 1. Type declare instruction-
  declare the variable
@@ -94,7 +94,7 @@ float a = 8 // it will become a = 8.0  (promotion)
 its not the exponential . C don't have exponential
 
 //Chapter3
-Decision making instructions in c
+<!-- Decision making instructions in c -->
 
 1. if-else
 The syntax of an if-else statement in C looks like:
@@ -104,3 +104,36 @@ if (condition_to_be_checked) {
  // Statements if condition is false
 }
 
+Logical operators- &&, || and !=
+
+<!-- A typical if - else if - else ladder looks like this: -->
+if (condition1) {
+ // Statements
+}
+else if (condition2) {
+ // Statements
+}
+else {
+ // Statements
+}
+<!-- Important Note -->
+01
+Using if-else if-else reduces indents.
+02
+The last "else" is optional.
+03
+Also there can be any number of "else if".
+04
+Last else is executed only if all conditions fail
+
+<!-- Conditional operators
+condition? expression -if-true : expression-if-false
+
+<!-- switvh case -->
+switch(integer expression){
+    case:
+         //code;
+    default:
+         //code
+
+}
