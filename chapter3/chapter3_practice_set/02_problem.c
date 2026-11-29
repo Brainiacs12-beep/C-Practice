@@ -13,5 +13,4 @@ int main(){
     return 0;
 }
 
-
 //if want output as i am not 11 then change if(a==11)
