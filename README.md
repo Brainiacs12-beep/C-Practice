@@ -137,3 +137,6 @@ switch(integer expression){
          //code
 
 }
+
+<!-- ASCII VALUE -->
+they are corresponding integer value of characters.
