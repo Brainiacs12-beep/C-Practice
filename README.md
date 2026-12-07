@@ -140,3 +140,7 @@ switch(integer expression){
 
 <!-- ASCII VALUE -->
 they are corresponding integer value of characters.
+
+<!-- Loops -->
+
+1. while loop-
